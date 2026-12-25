@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ZOO.MainWindow">
+    <Position X="2.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABVIAIgAACCAIABAAAAIMAAQAKAAAAAAAABAEAQCIAg=</HashCode>
+      <FileName>MainWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ZOO.Data.DataStorage">
+    <Position X="0.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACgAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAABAAAAA=</HashCode>
+      <FileName>Data\DataStorage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Animal">
+    <Position X="12.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAADAAAAAQAAAIAAIAAAAAQAIAAEAAAAIAAAAAIAAAA=</HashCode>
+      <FileName>Models\Animals\Animal.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ZOO.Models.Bird">
+    <Position X="12.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAIAAAAAAAAAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Animals\Bird.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Breed">
+    <Position X="7" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAIAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Animals\Breed.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Cat">
+    <Position X="14.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAIAAAAAAAAAAAAAAAAgAAAAAAAAA=</HashCode>
+      <FileName>Models\Animals\Cat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Dog">
+    <Position X="10.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAACAAIAAIAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Animals\Dog.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Product.Customer">
+    <Position X="5.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Models\Product\Customer.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Product.Product" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAADAAAAAQAgAMAAoABAAIQAAAAEAAAAAAAAAAAgAAA=</HashCode>
+      <FileName>Models\Product\Product.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Models.Product.Sale">
+    <Position X="7" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECAAAAAAAQCAAAAAAAAAAAAAAAABAAAAAAAAEAAAA=</HashCode>
+      <FileName>Models\Product\Sale.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Product.SaleItem">
+    <Position X="5.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MAACAAAAAABAAAAAAAAAAAAAAAAAAACAIAAAgCAAEAA=</HashCode>
+      <FileName>Models\Product\SaleItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Models.Product.Supplier">
+    <Position X="8.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Models\Product\Supplier.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Views.AnalyticsView" BaseTypeListCollapsed="true">
+    <Position X="2.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgEAAAAAAACCAAAABBAAAAQAAAAAABAAAAAGAAAAAAA=</HashCode>
+      <FileName>Views\AnalyticsView.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Views.AnimalsView" BaseTypeListCollapsed="true">
+    <Position X="4.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAACAAAAIAAAAAAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Views\AnimalsView.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Views.ProductsView" BaseTypeListCollapsed="true">
+    <Position X="4.25" Y="10.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAFIBAAIAAAAAQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Views\ProductsView.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Views.ReferenceView" BaseTypeListCollapsed="true">
+    <Position X="6" Y="11" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAIAAAAAIAAIAAQAAQAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Views\ReferenceView.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Views.SalesView" BaseTypeListCollapsed="true">
+    <Position X="6" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAACBAABIACBAAAAAAgAAAAAAAgAAAAAAAAA=</HashCode>
+      <FileName>Views\SalesView.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Views.AnalyticsQueryWindow" BaseTypeListCollapsed="true">
+    <Position X="0.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECASAAAAAAgAACAACQABAAAAAAAAAABAAACAAAAAA=</HashCode>
+      <FileName>Views\AnalyticsQueryWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ZOO.Services.AnalyticsService">
+    <Position X="8.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAACCEABgAAgEAAAAAAAAAAQAAAACAAAAAAA=</HashCode>
+      <FileName>Services\AnalyticsService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.AnimalService">
+    <Position X="10.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAGAAAAAAA=</HashCode>
+      <FileName>Services\AnimalService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.BreedService">
+    <Position X="12" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAAAAAAAAAAAAAAAAAAAIAAAAAACAACEAAA=</HashCode>
+      <FileName>Services\BreedService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.CustomerService">
+    <Position X="13.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAABAAAAAAAACAAAAAAIAAGAAAAAAA=</HashCode>
+      <FileName>Services\CustomerService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.ProductService">
+    <Position X="8.5" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAIAQAgAAAAAAAAAAAACAAAAAAA=</HashCode>
+      <FileName>Services\ProductService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.SaleService">
+    <Position X="10.25" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAAAAAAAAAACAAAAAAACAAAAACAAAAAAA=</HashCode>
+      <FileName>Services\SaleService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ZOO.Services.SupplierService">
+    <Position X="12" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAAAAAACACAAAAAAAAAAAAAAAACAAAQAAA=</HashCode>
+      <FileName>Services\SupplierService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="ZOO.Interfaces.ISellable">
+    <Position X="10.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAIAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Interfaces\Interface1.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

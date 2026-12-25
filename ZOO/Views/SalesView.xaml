@@ -1,0 +1,52 @@
+<UserControl x:Class="ZOO.Views.SalesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent"
+             HorizontalAlignment="Stretch"
+             VerticalAlignment="Stretch">
+
+    <Grid>
+        <DataGrid x:Name="SalesGrid"
+                  SelectedValuePath="Id"
+                  Style="{StaticResource DataGridStyle}"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  MouseDoubleClick="SalesGrid_MouseDoubleClick">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="№ продажи"
+                                    Binding="{Binding Id}"
+                                    Width="100"/>
+
+                <DataGridTextColumn Header="Дата продажи"
+                                    Binding="{Binding SaleDate, StringFormat={}{0:dd.MM.yyyy HH:mm}}"
+                                    Width="180"/>
+
+                <DataGridTextColumn Header="Покупатель"
+                                    Binding="{Binding Customer.Name}"
+                                    Width="*"/>
+
+                <DataGridTextColumn Header="Количество позиций"
+                                    Binding="{Binding Items.Count}"
+                                    Width="160"/>
+
+                <DataGridTextColumn Header="Сумма"
+                                    Binding="{Binding TotalAmount, StringFormat={}{0:N2} ₽}"
+                                    Width="150"/>
+
+                <DataGridTemplateColumn Header="" Width="120">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Подробнее"
+                                    Style="{StaticResource TableButtonStyle}"
+                                    Click="Details_Click"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+    </Grid>
+</UserControl>

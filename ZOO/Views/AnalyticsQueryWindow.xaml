@@ -1,0 +1,165 @@
+<Window x:Class="ZOO.Views.AnalyticsQueryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Выполнение аналитического запроса"
+        Height="520"
+        Width="550"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource CanvasBrush}" Foreground="{StaticResource TextBrush}">
+
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Выбор запроса -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Выберите аналитический запрос:"
+                       FontSize="15"
+                       Foreground="{StaticResource TextBrush}"
+                       Margin="0,0,0,8"/>
+
+            <ComboBox x:Name="QueryComboBox"
+                      Style="{StaticResource ComboBoxStyle}"
+ 
+                      SelectionChanged="QueryComboBox_SelectionChanged">
+
+                <ComboBoxItem Content="Животные заданной породы"/>
+                <ComboBoxItem Content="Животные определённого возраста"/>
+                <ComboBoxItem Content="Животные, доступные для продажи"/>
+                <ComboBoxItem Content="Самые дорогие животные"/>
+                <ComboBoxItem Content="Товары, отсутствующие на складе"/>
+                <ComboBoxItem Content="Продажи за период"/>
+                <ComboBoxItem Content="Прибыль магазина"/>
+
+            </ComboBox>
+        </StackPanel>
+
+        <!-- Параметры запросов -->
+        <Border Grid.Row="2"
+                Background="{StaticResource SurfaceBrush}"
+                BorderBrush="{StaticResource LineBrush}"
+                BorderThickness="1"
+                CornerRadius="8"
+                Padding="18"
+                Margin="0,20,0,15">
+
+            <Grid>
+
+                <!-- Запрос 1 -->
+                <StackPanel x:Name="BreedPanel"
+                            Visibility="Collapsed">
+
+                    <TextBlock Text="Выберите породу:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,0,0,8"/>
+
+                    <ComboBox x:Name="BreedComboBox"
+                              Style="{StaticResource ComboBoxStyle}"
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="Id"/>
+                </StackPanel>
+
+                <!-- Запрос 2 -->
+                <StackPanel x:Name="AgePanel"
+                            Visibility="Collapsed">
+
+                    <TextBlock Text="Возраст животного (в полных годах):"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,0,0,8"/>
+
+                    <TextBox x:Name="AgeTextBox"
+                             Style="{StaticResource TextBoxStyle}"
+                             Text="1"/>
+                </StackPanel>
+
+                <!-- Запрос 3 -->
+                <TextBlock x:Name="AvailablePanel"
+                           Text="Параметры не требуются."
+                           Visibility="Collapsed"
+                           VerticalAlignment="Top"
+                           Foreground="{StaticResource TextBrush}"/>
+
+                <!-- Запрос 4 -->
+                <StackPanel x:Name="ExpensivePanel"
+                            Visibility="Collapsed">
+
+                    <TextBlock Text="Количество самых дорогих животных:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,0,0,8"/>
+
+                    <TextBox x:Name="CountTextBox"
+                             Style="{StaticResource TextBoxStyle}"
+                             Text="5"/>
+                </StackPanel>
+
+                <!-- Запрос 5 -->
+                <TextBlock x:Name="OutOfStockPanel"
+                           Text="Параметры не требуются."
+                           Visibility="Collapsed"
+                           VerticalAlignment="Top"
+                           Foreground="{StaticResource TextBrush}"/>
+
+                <!-- Запрос 6 -->
+                <StackPanel x:Name="SalesPanel"
+                            Visibility="Collapsed">
+
+                    <TextBlock Text="Начальная дата:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,0,0,8"/>
+
+                    <DatePicker x:Name="StartDatePicker"
+                                Style="{StaticResource DatePickerStyle}"/>
+
+                    <TextBlock Text="Конечная дата:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,15,0,8"/>
+
+                    <DatePicker x:Name="EndDatePicker"
+                                Style="{StaticResource DatePickerStyle}"/>
+                </StackPanel>
+
+                <!-- Запрос 7 -->
+                <StackPanel x:Name="ProfitPanel"
+                            Visibility="Collapsed">
+
+                    <TextBlock Text="Начальная дата:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,0,0,8"/>
+
+                    <DatePicker x:Name="ProfitStartDatePicker"
+                                Style="{StaticResource DatePickerStyle}"/>
+
+                    <TextBlock Text="Конечная дата:"
+                               Foreground="{StaticResource TextBrush}"
+                               Margin="0,15,0,8"/>
+
+                    <DatePicker x:Name="ProfitEndDatePicker"
+                                Style="{StaticResource DatePickerStyle}"/>
+                </StackPanel>
+
+            </Grid>
+        </Border>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right">
+
+            <Button Content="Отмена"
+                    Style="{StaticResource SecondaryButtonStyle}"
+                    Margin="0,0,10,0"
+                    Click="Cancel_Click"/>
+
+            <Button Content="Выполнить"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    Click="Run_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
